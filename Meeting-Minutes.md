@@ -10,4 +10,5 @@
 * Event class
 * Test with mock data, don't need firebase
 * Event needs list of users
-
+* Eric Daniel Nina fix navigation bars, XML
+* Ryan Momo Arno start implementing buttons
