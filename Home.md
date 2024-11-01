@@ -14,14 +14,17 @@ Eric Ding - eyding
 
 # Risk Levels
 ## High Risk Level
-This means this task is extremely important to complete
-Most of the tasks under this category are required features for the app to be able to run
+Task is extremely important to complete
+
+Tasks under this category are required features for the app to run
 ## Medium Risk Level
-This means this task is somewhat important to complete
-Most of the tasks under this category are not essential (to run) to the app but are important to have
+Task is somewhat important to complete
+
+Tasks under this category are not essential (to run) to the app but are important 
 ## Low Risk Level
-This means this task is not important to complete (an add on feature)
-Most of the tasks under this category are not as important, but they are nice to have
+Task is not important to complete 
+
+Tasks under this category are not as important, but they are nice to have
 
 
 # Story Point Guide
