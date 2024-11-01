@@ -1,4 +1,3 @@
-## Meeting Minutes
+## Oct 24
 
-- **Oct 24**
-- **Oct 31**
+## Oct 31
