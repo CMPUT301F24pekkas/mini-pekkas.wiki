@@ -33,6 +33,6 @@ Most of the tasks under this category are not as important, but they are nice to
 
 * Story Point 8 means this task takes 8 hours or less to complete
 
-Story Point 8+ means this task takes 8 or more hours to complete
+* Story Point 8+ means this task takes 8 or more hours to complete
 
 
