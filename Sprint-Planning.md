@@ -1,4 +1,4 @@
-# Sprint Oct 17- 24
+# Sprint Oct 17 - 24
 * Make Admin UI - Eric
 * Make Organizer UI - Nina
 * Make User UI - Daniel
@@ -11,3 +11,4 @@
 * User Navigation Bar - Arno
 * Organizer Navigation Bar - Momo
 
+# Sprint Oct 24 - 31
