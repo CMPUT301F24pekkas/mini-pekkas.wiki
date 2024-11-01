@@ -26,6 +26,24 @@ Task is not important to complete
 
 Tasks under this category are not as important, but they are nice to have
 
+# Priority
+## Urgent
+Task should come before all else
+
+Task is mandatory for most other storypoints of app
+## Significant
+Task should come before anything not urgent
+
+Task is mandatory for some other storypoints
+## Moderate
+Task depends on urgent or significant tasks to work
+
+Task does not impact many other story points
+## Minor
+Task relies on one of the above to work
+
+Finishing task is not mandatory for other tasks
+
 
 # Story Point Guide
 * Story Point 1 means this task takes 1 hour or less to complete
