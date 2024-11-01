@@ -15,6 +15,6 @@
 Did not plan any sprints
 
 # Sprint Nov 1 - 8
-fix navigation bars, XML. Continue working on UI - Eric Daniel Nina
-Implement Event array adaptor, start implementing button functionality and storyboards - Momo Arno 
-Get Firebase class to reliable state - Ryan
+* fix navigation bars, XML. Continue working on UI - Eric Daniel Nina
+* Implement Event array adaptor, start implementing button functionality and storyboards - Momo Arno 
+* Get Firebase class to reliable state - Ryan
