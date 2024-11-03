@@ -18,14 +18,14 @@ Did not plan any sprints
 * fix navigation bars, XML. Continue working on UI - Eric Daniel Nina
 * Implement Event array adaptor, start implementing button functionality and storyboards - Momo Arno 
 * Get Firebase class to reliable state - Ryan
-US 01.02.01 - Provide personal information (name, email, optional phone) - Eric
-US 01.03.03 - Generate a profile picture from profile name if no image is uploaded - Daniel
-Convert users into organizers - Eric Daniel Nina
-US 01.07.01 - Be identified by my device (no username/password required) - Eric
-Organizer Navigation Bar Fixed - Daniel
-User Navigation Bar Fixed - Nina
-US 02.01.01 - Create a new event and generate a unique promotional QR code - Daniel
-Firebase Update - Ryan
-US 02.01.01 - Create a new event and generate a unique promotional QR code - Arno
+* US 01.02.01 - Provide personal information (name, email, optional phone) - Eric
+* US 01.03.03 - Generate a profile picture from profile name if no image is uploaded - Daniel
+* Convert users into organizers - Eric Daniel Nina
+* US 01.07.01 - Be identified by my device (no username/password required) - Eric
+* Organizer Navigation Bar Fixed - Daniel
+* User Navigation Bar Fixed - Nina
+* US 02.01.01 - Create a new event and generate a unique promotional QR code - Daniel
+* Firebase Update - Ryan
+* US 02.01.01 - Create a new event and generate a unique promotional QR code - Arno
 
 [#8](https://github.com/CMPUT301F24pekkas/mini-pekkas/issues/8)
