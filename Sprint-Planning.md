@@ -27,5 +27,5 @@ Did not plan any sprints
 * US 02.01.01 - Create a new event and generate a unique promotional QR code - Daniel
 * Firebase Update - Ryan
 * US 02.01.01 - Create a new event and generate a unique promotional QR code - Arno
-
+* US 01.02.02 - Update personal information (name, email, contact) on profile - Eric
 [#8](https://github.com/CMPUT301F24pekkas/mini-pekkas/issues/8)
