@@ -16,3 +16,10 @@
 * Eric Daniel Nina fix navigation bars, XML
 * Momo Arno start implementing buttons
 * Ryan works to complete Firebase class
+
+## Nov 4
+* Momo do event add, edit, delete
+* Eric do profile pictures and event banner
+* Daniel do QR code related
+* Ryan firebase for events
+* Arno help Ryan, Figma
