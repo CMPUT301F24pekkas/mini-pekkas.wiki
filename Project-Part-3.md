@@ -1,5 +1,11 @@
 # Addressing Feedback
-
+* Sizes are now in numbers
+* Sprit planning
+* Wiki is done correctly
+* User stories updated with description
+* Issues tab in function
+* Javadoc comments added
+* Daily Updates
 # Updated User Interface Mockups and Storyboard Sequences
 ![mini-pekkas mockup](https://github.com/user-attachments/assets/4f33ee50-55ad-4fc8-87a0-1263db94e4b3)
 ![mini-pekkas mockup](https://github.com/user-attachments/assets/92ce898c-6075-48ca-99b1-95542ab9d379)
