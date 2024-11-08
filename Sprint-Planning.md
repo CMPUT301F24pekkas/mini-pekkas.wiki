@@ -42,5 +42,7 @@
 | US 01.03.02 - Remove profile picture if needed                                                 | Eric                        |
 | US 01.04.03 - Opt-out of notifications from organizers and admins                              | Eric                        |
 | US 01.06.01 - View event details by scanning the promotional QR code                           | Daniel                      |
+| UML Diagram                                                                                    | Daniel                      |
+
 
 [Issue #8](https://github.com/CMPUT301F24pekkas/mini-pekkas/issues/8)
