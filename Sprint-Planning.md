@@ -1,36 +1,43 @@
-# Sprint Oct 17 - 24
-* Make Admin UI - Eric
-* Make Organizer UI - Nina
-* Make User UI - Daniel
-* Link Firebase to Project - Ryan
-* Make Notification UI - Daniel
-* Update Mockups - Eric 
-* Update Storyboard - Eric
-* Update CRC cards - All
-* Admin Navigation Bar - Ryan
-* User Navigation Bar - Arno
-* Organizer Navigation Bar - Momo
+### Sprint Oct 17 - 24
 
-# Sprint Oct 24 - 31
-Did not plan any sprints
+| Task                            | Assigned To    |
+|---------------------------------|----------------|
+| Make Admin UI                   | Eric           |
+| Make Organizer UI               | Nina           |
+| Make User UI                    | Daniel         |
+| Link Firebase to Project        | Ryan           |
+| Make Notification UI            | Daniel         |
+| Update Mockups                  | Eric           |
+| Update Storyboard               | Eric           |
+| Update CRC cards                | All            |
+| Admin Navigation Bar            | Ryan           |
+| User Navigation Bar             | Arno           |
+| Organizer Navigation Bar        | Momo           |
 
-# Sprint Nov 1 - 8
-* fix navigation bars, XML. Continue working on UI - Eric Daniel Nina
-* Implement Event array adaptor, start implementing button functionality and storyboards - Momo Arno 
-* Get Firebase class to reliable state - Ryan
-* US 01.02.01 - Provide personal information (name, email, optional phone) - Eric
-* US 01.03.03 - Generate a profile picture from profile name if no image is uploaded - Daniel
-* Convert users into organizers - Eric Daniel Nina
-* US 01.07.01 - Be identified by my device (no username/password required) - Eric
-* Organizer Navigation Bar Fixed - Daniel
-* User Navigation Bar Fixed - Nina
-* US 02.01.01 - Create a new event and generate a unique promotional QR code - Daniel
-* Firebase Update - Ryan
-* US 02.01.01 - Create a new event and generate a unique promotional QR code - Arno
-* US 01.02.02 - Update personal information (name, email, contact) on profile - Eric
-* US 02.01.04 - Store hash data of the generated QR code -  Daniel
-* US 02.01.02 - As an organizer I want to store hash data of the generated QR code in my database - Daniel
-* US 02.04.01 - Upload an event poster to provide visual information - Eric
-* US 01.03.01 - Upload a profile picture for a personalized experience - Eric
+### Sprint Oct 24 - 31
 
-[#8](https://github.com/CMPUT301F24pekkas/mini-pekkas/issues/8)
+*No planned sprints*
+
+### Sprint Nov 1 - 8
+
+| Task                                                                                           | Assigned To                |
+|------------------------------------------------------------------------------------------------|-----------------------------|
+| Fix navigation bars, XML. Continue working on UI                                               | Eric, Daniel, Nina          |
+| Implement Event array adaptor, start implementing button functionality and storyboards         | Momo, Arno                  |
+| Get Firebase class to reliable state                                                           | Ryan                        |
+| US 01.02.01 - Provide personal information (name, email, optional phone)                       | Eric                        |
+| US 01.03.03 - Generate a profile picture from profile name if no image is uploaded             | Daniel                      |
+| Convert users into organizers                                                                  | Eric, Daniel, Nina          |
+| US 01.07.01 - Be identified by my device (no username/password required)                       | Eric                        |
+| Organizer Navigation Bar Fixed                                                                 | Daniel                      |
+| User Navigation Bar Fixed                                                                      | Nina                        |
+| US 02.01.01 - Create a new event and generate a unique promotional QR code                     | Daniel                      |
+| Firebase Update                                                                               | Ryan                        |
+| US 02.01.01 - Create a new event and generate a unique promotional QR code                     | Arno                        |
+| US 01.02.02 - Update personal information (name, email, contact) on profile                    | Eric                        |
+| US 02.01.04 - Store hash data of the generated QR code                                         | Daniel                      |
+| US 02.01.02 - As an organizer I want to store hash data of the generated QR code in my database | Daniel                      |
+| US 02.04.01 - Upload an event poster to provide visual information                             | Eric                        |
+| US 01.03.01 - Upload a profile picture for a personalized experience                           | Eric                        |
+
+[Issue #8](https://github.com/CMPUT301F24pekkas/mini-pekkas/issues/8)
