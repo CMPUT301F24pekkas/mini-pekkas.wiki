@@ -26,7 +26,7 @@
 | Implement Event array adaptor, start implementing button functionality and storyboards         | Momo, Arno                  |
 | Get Firebase class to reliable state                                                           | Ryan                        |
 | US 01.02.01 - Provide personal information (name, email, optional phone)                       | Eric                        |
-| US 01.03.03 - Generate a profile picture from profile name if no image is uploaded             | Daniel                      |
+| US 01.03.03 - Generate a profile picture from profile name if no image is uploaded             | Daniel, Eric                |
 | Convert users into organizers                                                                  | Eric, Daniel, Nina          |
 | US 01.07.01 - Be identified by my device (no username/password required)                       | Eric                        |
 | Organizer Navigation Bar Fixed                                                                 | Daniel                      |
