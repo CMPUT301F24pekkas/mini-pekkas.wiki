@@ -57,4 +57,11 @@ Finishing task is not mandatory for other tasks
 
 [CRC Cards](https://drive.google.com/file/d/14zBqq63YF87CrZRUO3c564jBjFOMphmY/view?usp=sharing)
 
+![image](https://github.com/user-attachments/assets/27b10973-cb9d-47a8-94b8-6efa3aea5a47)
+![image](https://github.com/user-attachments/assets/11e57865-7db5-41b3-a5f3-aa7d7f666b25)
+![image](https://github.com/user-attachments/assets/4e45b480-d712-4550-b9a5-5fba46babd6b)
+![image](https://github.com/user-attachments/assets/e7b006ee-c2d5-473a-9dde-702264d5cdf6)
+![image](https://github.com/user-attachments/assets/70032a22-24da-4b7f-9907-35bd1b5c99e7)
+![image](https://github.com/user-attachments/assets/0ed66c76-9a22-4dcc-835b-a5e2fcb413c7)
+
 [Figma Mockups and Storyboard](https://www.figma.com/design/aBRGmx8qcp1QHNhpf8LuwY/mini-pekkas-mockup?node-id=16-582&t=4XPzQP4m5bEin2tu-1)
