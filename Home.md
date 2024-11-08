@@ -65,5 +65,6 @@ Finishing task is not mandatory for other tasks
 ![image](https://github.com/user-attachments/assets/0ed66c76-9a22-4dcc-835b-a5e2fcb413c7)
 
 [Figma Mockups and Storyboard](https://www.figma.com/design/aBRGmx8qcp1QHNhpf8LuwY/mini-pekkas-mockup?node-id=16-582&t=4XPzQP4m5bEin2tu-1)
+![CMPUT301 drawio](https://github.com/user-attachments/assets/4147bb94-1773-4725-bcd5-5448b4906375)
 
 [UML Diagram](https://drive.google.com/file/d/1wiFC2gMcatjEQ4cr5waqc7PJcuEpQfcc/view?usp=sharing)
