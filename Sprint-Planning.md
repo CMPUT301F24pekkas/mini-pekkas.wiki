@@ -39,5 +39,6 @@
 | US 02.01.02 - As an organizer I want to store hash data of the generated QR code in my database | Daniel                      |
 | US 02.04.01 - Upload an event poster to provide visual information                             | Eric                        |
 | US 01.03.01 - Upload a profile picture for a personalized experience                           | Eric                        |
+|US 01.03.02 - Remove profile picture if needed                                                  | Eric                        |
 
 [Issue #8](https://github.com/CMPUT301F24pekkas/mini-pekkas/issues/8)
