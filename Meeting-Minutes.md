@@ -23,3 +23,10 @@
 * Daniel do QR code related
 * Ryan firebase for events
 * Arno help Ryan, Figma
+
+## Nov 7
+* Wiki needs to be in tables
+* AT LEAST 22 user stories done
+* Code should all have same naming convention
+* Everything needs comments, javadoc ect
+* Users join events is a must before its due
