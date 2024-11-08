@@ -40,5 +40,6 @@
 | US 02.04.01 - Upload an event poster to provide visual information                             | Eric                        |
 | US 01.03.01 - Upload a profile picture for a personalized experience                           | Eric                        |
 | US 01.03.02 - Remove profile picture if needed                                                 | Eric                        |
+| US 01.04.03 - Opt-out of notifications from organizers and admins                              | Eric                        |
 
 [Issue #8](https://github.com/CMPUT301F24pekkas/mini-pekkas/issues/8)
