@@ -53,6 +53,8 @@ Finishing task is not mandatory for other tasks
 * Story Point 8+ means this task takes 8 or more hours to complete
 
 ## Links
+![image](https://github.com/user-attachments/assets/d5f014c2-fc7a-4d6a-b569-027099c0cbca)
+
 [CRC Cards](https://drive.google.com/file/d/14zBqq63YF87CrZRUO3c564jBjFOMphmY/view?usp=sharing)
 
 [Figma Mockups and Storyboard](https://www.figma.com/design/aBRGmx8qcp1QHNhpf8LuwY/mini-pekkas-mockup?node-id=16-582&t=4XPzQP4m5bEin2tu-1)
