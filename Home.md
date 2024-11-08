@@ -1,16 +1,12 @@
 Welcome to the mini-pekkas wiki!
 # Team Members:
-Ryan Yan - ry7
-
-Daniel Aderemi - daderemi
-
-Nina Han - nhan3
-
-Momo Chen - zhouzihe
-
-Arno Xu - anxu
-
-Eric Ding - eyding
+| Name           | CCID      |
+|----------------|-----------|
+| Daniel Aderemi | daderemi  |
+| Nina Han       | nhan3     |
+| Momo Chen      | zhouzihe  |
+| Arno Xu        | anxu      |
+| Eric Ding      | eyding    |
 
 # Risk Levels
 ## High Risk Level
