@@ -33,12 +33,12 @@
 | User Navigation Bar Fixed                                                                      | Nina                        |
 | US 02.01.01 - Create a new event and generate a unique promotional QR code                     | Daniel                      |
 | Firebase Update                                                                               | Ryan                        |
-| US 02.01.01 - Create a new event and generate a unique promotional QR code                     | Arno                        |
+| US 02.01.01 - Create a new event and generate a unique promotional QR code                     | Daniel                      |
 | US 01.02.02 - Update personal information (name, email, contact) on profile                    | Eric                        |
 | US 02.01.04 - Store hash data of the generated QR code                                         | Daniel                      |
 | US 02.01.02 - As an organizer I want to store hash data of the generated QR code in my database | Daniel                      |
 | US 02.04.01 - Upload an event poster to provide visual information                             | Eric                        |
 | US 01.03.01 - Upload a profile picture for a personalized experience                           | Eric                        |
-|US 01.03.02 - Remove profile picture if needed                                                  | Eric                        |
+| US 01.03.02 - Remove profile picture if needed                                                 | Eric                        |
 
 [Issue #8](https://github.com/CMPUT301F24pekkas/mini-pekkas/issues/8)
