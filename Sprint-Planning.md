@@ -53,5 +53,6 @@
 | US 01.06.01 - View event details by scanning the promotional QR code                           | Nina, Daniel, Ryan         |
 | US 02.02.03 - enable or disable the geolocation requirement for my event.                      | Nina                       |
 | US 02.03.01 - Limit the number of entrants who can join the waiting list (optional)            | Eric                       |
+| Made events show on organizer home page            | Momo |
 
 [Issue #8](https://github.com/CMPUT301F24pekkas/mini-pekkas/issues/8)
