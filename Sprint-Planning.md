@@ -41,8 +41,17 @@
 | US 01.03.01 - Upload a profile picture for a personalized experience                           | Eric                        |
 | US 01.03.02 - Remove profile picture if needed                                                 | Eric                        |
 | US 01.04.03 - Opt-out of notifications from organizers and admins                              | Eric                        |
-| US 01.06.01 - View event details by scanning the promotional QR code                           | Daniel                      |
 | UML Diagram                                                                                    | Daniel                      |
 
+### Work Done Over Reading Week, Not Planned Sprint
+| Task                                                                                           | Assigned To                |
+|------------------------------------------------------------------------------------------------|-----------------------------|
+| US 03.04.01 - Browse events                                                                    | Daniel, Ryan               |
+| US 03.06.01 - Browse images                                                                    | Daniel, Ryan               |
+| US 03.05.01 - Browse profiles                                                                  | Daniel, Ryan               |
+| US 03.01.01 - Remove events                                                                    | Daniel, Ryan               |
+| US 01.06.01 - View event details by scanning the promotional QR code                           | Nina, Daniel, Ryan         |
+| US 02.02.03 - enable or disable the geolocation requirement for my event.                      | Nina                       |
+| US 02.03.01 - Limit the number of entrants who can join the waiting list (optional)            | Eric                       |
 
 [Issue #8](https://github.com/CMPUT301F24pekkas/mini-pekkas/issues/8)
