@@ -60,12 +60,18 @@ Finishing task is not mandatory for other tasks
 ![image](https://github.com/user-attachments/assets/27b10973-cb9d-47a8-94b8-6efa3aea5a47)
 ![image](https://github.com/user-attachments/assets/11e57865-7db5-41b3-a5f3-aa7d7f666b25)
 ![image](https://github.com/user-attachments/assets/4e45b480-d712-4550-b9a5-5fba46babd6b)
-![image](https://github.com/user-attachments/assets/e7b006ee-c2d5-473a-9dde-702264d5cdf6)
-![image](https://github.com/user-attachments/assets/70032a22-24da-4b7f-9907-35bd1b5c99e7)
-![image](https://github.com/user-attachments/assets/0ed66c76-9a22-4dcc-835b-a5e2fcb413c7)
+![Screenshot 2024-11-22 222116](https://github.com/user-attachments/assets/04ab344b-907f-4f3d-89be-a197dc916929)
+![Screenshot 2024-11-22 223038](https://github.com/user-attachments/assets/07cd7a1b-4129-4a35-8ed3-5f78ce2521bc)
+![Screenshot 2024-11-22 222003](https://github.com/user-attachments/assets/17d23967-d2c0-4768-ad3d-3e0602074b7f)
+
+<!-- In case we need the old ones for some reason -->
+<!--![image](https://github.com/user-attachments/assets/e7b006ee-c2d5-473a-9dde-702264d5cdf6)-->
+<!--![image](https://github.com/user-attachments/assets/70032a22-24da-4b7f-9907-35bd1b5c99e7)-->
+<!--![image](https://github.com/user-attachments/assets/0ed66c76-9a22-4dcc-835b-a5e2fcb413c7)-->
 
 [Figma Mockups and Storyboard](https://www.figma.com/design/aBRGmx8qcp1QHNhpf8LuwY/mini-pekkas-mockup?node-id=16-582&t=4XPzQP4m5bEin2tu-1)
 
 ![CMPUT301 drawio](https://github.com/user-attachments/assets/4147bb94-1773-4725-bcd5-5448b4906375)
 
 [UML Diagram](https://drive.google.com/file/d/1wiFC2gMcatjEQ4cr5waqc7PJcuEpQfcc/view?usp=sharing)
+
