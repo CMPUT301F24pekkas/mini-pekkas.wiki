@@ -57,14 +57,18 @@ Finishing task is not mandatory for other tasks
 
 [CRC Cards](https://drive.google.com/file/d/14zBqq63YF87CrZRUO3c564jBjFOMphmY/view?usp=sharing)
 
-![image](https://github.com/user-attachments/assets/27b10973-cb9d-47a8-94b8-6efa3aea5a47)
-![image](https://github.com/user-attachments/assets/11e57865-7db5-41b3-a5f3-aa7d7f666b25)
-![image](https://github.com/user-attachments/assets/4e45b480-d712-4550-b9a5-5fba46babd6b)
+![Screenshot 2024-11-22 225235](https://github.com/user-attachments/assets/f76a5ee9-23d7-4e43-bd85-642da2f89362)
+![Screenshot 2024-11-22 225215](https://github.com/user-attachments/assets/7488e08c-3105-46c9-a72d-5a6241860fe4)
+![Screenshot 2024-11-22 225226](https://github.com/user-attachments/assets/2d006f71-993d-400b-baf4-95718b1dc705)
+
 ![Screenshot 2024-11-22 222116](https://github.com/user-attachments/assets/04ab344b-907f-4f3d-89be-a197dc916929)
 ![Screenshot 2024-11-22 223038](https://github.com/user-attachments/assets/07cd7a1b-4129-4a35-8ed3-5f78ce2521bc)
 ![Screenshot 2024-11-22 222003](https://github.com/user-attachments/assets/17d23967-d2c0-4768-ad3d-3e0602074b7f)
 
 <!-- In case we need the old ones for some reason -->
+<!--![image](https://github.com/user-attachments/assets/27b10973-cb9d-47a8-94b8-6efa3aea5a47)-->
+<!--![image](https://github.com/user-attachments/assets/11e57865-7db5-41b3-a5f3-aa7d7f666b25)-->
+<!--![image](https://github.com/user-attachments/assets/4e45b480-d712-4550-b9a5-5fba46babd6b)-->
 <!--![image](https://github.com/user-attachments/assets/e7b006ee-c2d5-473a-9dde-702264d5cdf6)-->
 <!--![image](https://github.com/user-attachments/assets/70032a22-24da-4b7f-9907-35bd1b5c99e7)-->
 <!--![image](https://github.com/user-attachments/assets/0ed66c76-9a22-4dcc-835b-a5e2fcb413c7)-->
