@@ -54,5 +54,19 @@
 | US 02.02.03 - enable or disable the geolocation requirement for my event.                      | Nina                       |
 | US 02.03.01 - Limit the number of entrants who can join the waiting list (optional)            | Eric                       |
 | Made events show on organizer home page            | Momo |
+| US 03.02.01 - Remove profiles                                                                  | Daniel                     |
+
+### Sprint Nov 25 - Dec 2
+| Task                                                                                           | Assigned To                |
+| US 01.08.01 - Be warned before joining a waiting list that requires geolocation.               | Daniel                     |
+| US 02.06.01 - I want to view a list of all chosen entrants who are invited to apply            | Momo, Ryan, Arno           |
+| US 02.06.03 - I want to see a final list of entrants who enrolled for the event                | Momo, Ryan, Arno           |
+| US 02.06.04 - I want to cancel entrants that did not sign up for the event                     | Momo, Ryan, Arno           |
+| US 02.02.01 - View the list of entrants who joined the event waiting list                      | Momo, Ryan, Arno           |
+| US 02.05.02 - Set the system to sample a specified number of attendees                         | Momo, Ryan, Arno           |
+| US 02.02.02 - See on a map where entrants joined my event waiting list from                    | Daniel                     |
+| US 03.03.02 - Remove hashed QR code data                                                       | Ryan                       |
+| US 03.07.01 - Remove facilities that violate app policy                                        | Ryan                       |
+
 
 [Issue #8](https://github.com/CMPUT301F24pekkas/mini-pekkas/issues/8)
