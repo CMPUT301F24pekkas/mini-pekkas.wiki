@@ -68,6 +68,7 @@
 | US 02.02.02 - See on a map where entrants joined my event waiting list from                    | Daniel                     |
 | US 03.03.02 - Remove hashed QR code data                                                       | Ryan                       |
 | US 03.07.01 - Remove facilities that violate app policy                                        | Ryan                       |
+| Make user become organizer                                                                     | Eric                       |
 
 
 [Issue #8](https://github.com/CMPUT301F24pekkas/mini-pekkas/issues/8)
