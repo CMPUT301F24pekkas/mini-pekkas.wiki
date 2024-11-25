@@ -58,6 +58,7 @@
 
 ### Sprint Nov 25 - Dec 2
 | Task                                                                                           | Assigned To                |
+|------------------------------------------------------------------------------------------------|-----------------------------|
 | US 01.08.01 - Be warned before joining a waiting list that requires geolocation.               | Daniel                     |
 | US 02.06.01 - I want to view a list of all chosen entrants who are invited to apply            | Momo, Ryan, Arno           |
 | US 02.06.03 - I want to see a final list of entrants who enrolled for the event                | Momo, Ryan, Arno           |
