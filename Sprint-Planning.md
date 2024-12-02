@@ -74,5 +74,6 @@
 | Bug Testing                                                                                    | Eric                       |
 | US 02.02.02 - See on a map where entrants joined my event waiting list from                    | Arno                       |
 | US 02.05.03 - Draw a replacement applicant when a selected applicant cancels/rejects           | Nina                       |
+| Notification UI                                                                                | Daniel                     |
 
 
