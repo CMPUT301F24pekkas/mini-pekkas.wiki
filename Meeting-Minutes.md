@@ -30,3 +30,14 @@
 * Code should all have same naming convention
 * Everything needs comments, javadoc ect
 * Users join events is a must before its due
+
+## Nov 18
+* Implement geolocation
+* Implement notification
+* Testing and bug fixing/searching
+
+## Oct 25
+* Arno does location stuff
+* Daniel Ryan admin
+* Nina works on notifications
+* Eric user to organizer
