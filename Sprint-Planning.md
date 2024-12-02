@@ -42,6 +42,7 @@
 | US 01.03.02 - Remove profile picture if needed                                                 | Eric                        |
 | US 01.04.03 - Opt-out of notifications from organizers and admins                              | Eric                        |
 | UML Diagram                                                                                    | Daniel                      |
+| Make Profile UI                                                                                | Eric                        |
 
 ### Work Done Over Reading Week, Not Planned Sprint
 | Task                                                                                           | Assigned To                |
