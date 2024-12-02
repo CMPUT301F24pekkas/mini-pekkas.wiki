@@ -7,6 +7,7 @@ Welcome to the mini-pekkas wiki!
 | Momo Chen      | zhouzihe  |
 | Arno Xu        | anxu      |
 | Eric Ding      | eyding    |
+| Ryan Yan       | ry7       |
 
 # Risk Levels
 ## High Risk Level
@@ -57,13 +58,14 @@ Finishing task is not mandatory for other tasks
 
 [CRC Cards](https://drive.google.com/file/d/14zBqq63YF87CrZRUO3c564jBjFOMphmY/view?usp=sharing)
 
-![Screenshot 2024-11-22 225235](https://github.com/user-attachments/assets/f76a5ee9-23d7-4e43-bd85-642da2f89362)
-![Screenshot 2024-11-22 225215](https://github.com/user-attachments/assets/7488e08c-3105-46c9-a72d-5a6241860fe4)
-![Screenshot 2024-11-22 225226](https://github.com/user-attachments/assets/2d006f71-993d-400b-baf4-95718b1dc705)
+![Screenshot 2024-12-02 153633](https://github.com/user-attachments/assets/3cf3bfbd-e44c-4efd-83ea-15d7ed21d29d)
+![Screenshot 2024-12-02 153652](https://github.com/user-attachments/assets/8f0de8e6-c43d-43d5-b4b4-f01281d40e8b)
+![Screenshot 2024-12-02 153715](https://github.com/user-attachments/assets/c206aeaa-cdce-47e6-b837-2365f57bce4b)
 
-![Screenshot 2024-11-22 222116](https://github.com/user-attachments/assets/04ab344b-907f-4f3d-89be-a197dc916929)
-![Screenshot 2024-11-22 223038](https://github.com/user-attachments/assets/07cd7a1b-4129-4a35-8ed3-5f78ce2521bc)
-![Screenshot 2024-11-22 222003](https://github.com/user-attachments/assets/17d23967-d2c0-4768-ad3d-3e0602074b7f)
+![Screenshot 2024-12-02 153901](https://github.com/user-attachments/assets/6ded2b79-d98a-49fc-8ac7-36999d0ad972)
+![Screenshot 2024-12-02 153940](https://github.com/user-attachments/assets/989cad05-138b-4266-bc11-1bf7b42e4dae)
+![Screenshot 2024-12-02 154007](https://github.com/user-attachments/assets/fc4bf545-de35-432a-8308-3da469f02ac7)
+
 
 <!-- In case we need the old ones for some reason -->
 <!--![image](https://github.com/user-attachments/assets/27b10973-cb9d-47a8-94b8-6efa3aea5a47)-->
