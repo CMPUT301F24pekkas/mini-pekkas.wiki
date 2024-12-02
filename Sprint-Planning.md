@@ -52,8 +52,9 @@
 | US 03.01.01 - Remove events                                                                    | Daniel, Ryan               |
 | US 01.06.01 - View event details by scanning the promotional QR code                           | Nina, Daniel, Ryan         |
 | US 02.02.03 - enable or disable the geolocation requirement for my event.                      | Nina                       |
-| US 02.03.01 - Limit the number of entrants who can join the waiting list (optional)            | Eric                       |
-| Made events show on organizer home page            | Momo |
+| US 02.03.01 - Limit the number of entrants who can join the waiting list (optional)            | Nina                       |
+| Made events show on organizer home page                                                        | Momo                       |
+| Make events show on user home page                                                             | Nina                       |
 | US 03.02.01 - Remove profiles                                                                  | Daniel                     |
 
 ### Sprint Nov 25 - Dec 2
