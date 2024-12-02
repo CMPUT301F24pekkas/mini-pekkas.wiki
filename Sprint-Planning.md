@@ -70,5 +70,6 @@
 | US 03.07.01 - Remove facilities that violate app policy                                        | Ryan                       |
 | Make user become organizer                                                                     | Eric                       |
 | Bug Testing                                                                                    | Eric                       |
+| US 02.02.02 - See on a map where entrants joined my event waiting list from                    | Nina                       |
 
 
